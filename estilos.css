@@ -1,0 +1,81 @@
+*{
+    margin: auto;
+}
+
+body{
+    background-color: beige;
+}
+
+header{
+    background-color: lightblue;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1{
+    text-align: center;
+}
+
+h2{
+    text-align: center;
+    margin-top: 20px;
+}
+
+p{
+    font-size: 22px;
+}
+
+#intro{
+    margin-top: 100px;
+    margin-left: 30px;
+}
+
+section{
+    display:flex;
+    margin-left: 300px;
+    margin-right: 300px;
+}
+
+nav{
+    display:flex;
+}
+
+#fotos{
+    text-align: right;
+}
+
+#grupo{
+   margin-top: 0;
+}
+
+#gruporunning{
+    margin-left: 800px;
+}
+
+ul{
+    margin-top: 40px;
+    margin-bottom: 20px;
+    list-style: circle;
+}
+
+#carreras2{
+    display: flex;
+    margin-left: 280px;
+    margin-right: 280px;
+}
+
+#mapas{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+footer img{
+    width: 1%;height: auto;
+    margin-left: 300px;
+}
+
+#Fotografias img{
+    display: flex;
+    margin-top: 20px;
+    gap: 20px;
+}
