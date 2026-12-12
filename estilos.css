@@ -37,6 +37,22 @@ section{
 
 nav{
     display:flex;
+    justify-content:space-between;
+    height: 50px;
+}
+
+nav a{
+    text-decoration: green;
+    text-transform: uppercase;
+}
+
+nav a:hover{
+    color: blue;
+    border-bottom: 2px solid blue;
+}
+
+nav a:active{
+    text-decoration: green;
 }
 
 #fotos{
