@@ -1,7 +1,3 @@
-*{
-    margin: auto;
-}
-
 body{
     background-color: beige;
 }
@@ -9,6 +5,7 @@ body{
 header{
     background-color: lightblue;
     font-family: Arial, Helvetica, sans-serif;
+    height: 120px;
 }
 
 h1{
@@ -37,8 +34,7 @@ section{
 
 nav{
     display:flex;
-    justify-content:space-between;
-    height: 50px;
+    justify-content:space-evenly;
 }
 
 nav a{
@@ -64,23 +60,17 @@ nav a:active{
 }
 
 #gruporunning{
-    margin-left: 800px;
+    display: flex;
+    justify-content: center;
 }
 
 ul{
-    margin-top: 40px;
-    margin-bottom: 20px;
     list-style: circle;
 }
 
 #carreras2{
     display: flex;
-    margin-left: 280px;
-    margin-right: 280px;
-}
-
-#mapas{
-    display: flex;
+    justify-content: center;
 }
 
 footer img{
@@ -88,8 +78,8 @@ footer img{
     margin-left: 300px;
 }
 
-#Fotografias img{
+#Fotografias{
     display: flex;
-    margin-top: 20px;
+    justify-content: center;
     gap: 20px;
 }
